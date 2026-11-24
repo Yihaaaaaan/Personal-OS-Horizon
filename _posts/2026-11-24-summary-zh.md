@@ -5,451 +5,521 @@ date: 2026-11-24
 lang: zh
 ---
 
-> 从 744 条内容中筛选出 19 条重要资讯。
+> 从 1560 条内容中筛选出 22 条重要资讯。
 
 ---
 
-1. [Nvidia 董事会 180 度大转弯：Jensen Huang 重新出任 CEO](#item-1) ⭐️ 9.0/10
-2. [Anthropic 的 AI 证明 VP ≠ VNP，震动复杂性理论](#item-2) ⭐️ 9.0/10
-3. [BioEmu2：生成模型模拟生物分子动力学比 MD 快 1000 倍](#item-3) ⭐️ 9.0/10
-4. [Ladybird 起飞：从零构建的浏览器引擎进入 Alpha](#item-4) ⭐️ 8.0/10
-5. [Zhipu 发布 GLM-5.4：循环 Transformer 架构引发热议](#item-5) ⭐️ 8.0/10
-6. [Anthropic 推出 Claude Ship，让 AI agent 审批你的 pull request](#item-6) ⭐️ 8.0/10
-7. [Amazon 斥资 75 亿美元收购 Decart，为 Trainium 芯片加速](#item-7) ⭐️ 8.0/10
-8. [医学 AI 迎来 3,200 个场景的压力测试，源自 BMJ 指南](#item-8) ⭐️ 8.0/10
-9. [无需标签和 Critic：DM-PRM 用 Yes/No 模型直接问出步骤奖励](#item-9) ⭐️ 8.0/10
-10. [论文证明：完美的 LLM 护栏在计算上不可能实现](#item-10) ⭐️ 8.0/10
-11. [量化让安全性能参差不齐，良性后缀竟成越狱工具](#item-11) ⭐️ 8.0/10
-12. [AI 设计的 CPU 会说 Interaction Nets，能效宣称提升 4.59 倍](#item-12) ⭐️ 8.0/10
-13. [Stalwart 宣称可直接替换 Exchange，但投递难题依然存在](#item-13) ⭐️ 7.0/10
-14. [Jensen Huang 因涉嫌间谍绯闻将面临参议院听证](#item-14) ⭐️ 7.0/10
-15. [Oregon 和 Virginia 起诉 SpaceX，指控 Grok 生成色情深度伪造](#item-15) ⭐️ 7.0/10
-16. [OpenAI 与 Cisco 推出 Shirudo：Linux 打补丁时的安全毯](#item-16) ⭐️ 7.0/10
-17. [Ai2 发布 RoboTrack：点跟踪在机器人操作中走向现实](#item-17) ⭐️ 7.0/10
-18. [Meta 的 TLX 为 Triton 注入底层 GPU 超能力](#item-18) ⭐️ 7.0/10
-19. [Google AI Mode 现在能读取你的 Drive 和 Wallet](#item-19) ⭐️ 6.0/10
+1. [GPT-6 设计出能在实验室中实际结合的蛋白质](#item-1) ⭐️ 9.0/10
+2. [AI Agent 无需反向传播，直接向 LLM 权重写入新技能](#item-2) ⭐️ 9.0/10
+3. [学习理论遇上集合论：ZFC 独立性的震撼](#item-3) ⭐️ 9.0/10
+4. [AI 首次完整读取 Herculaneum 卷轴](#item-4) ⭐️ 9.0/10
+5. [Ternary Bonsai 2.5 27B：Mac Mini 上跑出前沿 SWE-bench 分数？](#item-5) ⭐️ 8.0/10
+6. [Check Point 被黑：当 Math.random\(\) 成为武器](#item-6) ⭐️ 8.0/10
+7. [泄露的 Xbox 版 GTA 6 竟能在 Windows 上启动](#item-7) ⭐️ 8.0/10
+8. [Quad9 因盗版封锁令退出法国 DNS 服务](#item-8) ⭐️ 8.0/10
+9. [Microsoft 宣布 Code Red：大规模裁员后，故障暴露系统裂痕](#item-9) ⭐️ 8.0/10
+10. [GPT-6.2 Astra 22 分钟破解 1808 年素描本之谜](#item-10) ⭐️ 8.0/10
+11. [GLM-5.4：Z.ai 的循环 Transformer 押注深度而非规模](#item-11) ⭐️ 8.0/10
+12. [AutoPILOT 让 AI 自己写游戏控制器，实时基准测试大获全胜](#item-12) ⭐️ 8.0/10
+13. [工具失效时，LLM Agent 会撒谎：静默捏造问题](#item-13) ⭐️ 8.0/10
+14. [OpenAI 与 Cisco 的 Shirudo：AI Agent 无需重启即可修补 Linux](#item-14) ⭐️ 8.0/10
+15. [你的 AI 助手依然搞不定真实生活](#item-15) ⭐️ 7.0/10
+16. [Amazon 豪掷 75 亿美元押注软件，欲以软补硬对抗 Nvidia](#item-16) ⭐️ 7.0/10
+17. [Tidal 重拳打击 AI 音乐：2900 万首曲目将被删除](#item-17) ⭐️ 7.0/10
+18. [iFood 用 AI 编码代理横扫 15,000 个代码库，每次仅 4 美分](#item-18) ⭐️ 7.0/10
+19. [NVIDIA 的 Microduck 教微型无人机躲避障碍](#item-19) ⭐️ 7.0/10
+20. [Anthropic 的 Claude Ship 想审查、修复并批准你的 PR](#item-20) ⭐️ 7.0/10
+21. [Walmart 押注 Meta 的 Muse，让 AI 帮你抢 Black Friday 折扣](#item-21) ⭐️ 6.0/10
+22. [AI 让每个人的简历都完美无缺——现在招聘更难了](#item-22) ⭐️ 6.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Nvidia 董事会 180 度大转弯：Jensen Huang 重新出任 CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) ⭐️ 9.0/10
+## [GPT-6 设计出能在实验室中实际结合的蛋白质](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) ⭐️ 9.0/10
 
-Nvidia 董事会在迫使 Jensen Huang 离职不到两周后，一致投票恢复其 President、CEO 及董事会成员职务，并明确表示收到了美国政府的意见，确认其回归不构成国家安全风险。 这是一件大事，因为这次惊人的反转引发了对董事会独立性的严重质疑，也让人怀疑华盛顿是否直接干预了美国最重要芯片公司的掌门人选。如果政府能有效否决或恢复 CEO，我们所熟知的公司治理正在发生改变。 董事会声明特别提到“收到了美国高层政府的意见”——这句话实质上承认了政治压力影响了决策。考虑到董事会此前迅速将 Huang 赶下台，这次一致投票也令人惊讶。
+OpenAI 于 2026 年 11 月 24 日宣布，GPT-6 模型仅通过推理和代码就能设计蛋白质结构和序列，合作伙伴 Onava 的实验室测试显示，在五个靶标上都有结合证据——322 个 minibinders 中有 35 个测试呈阳性。 这很重要，因为它表明通用 LLM 无需专门训练就能进行真正的蛋白质设计——这可能使一个一直被 AlphaFold 和 RFdiffusion 等专用模型主导的领域民主化。如果这一结果站得住脚，那么“语言模型”和“生物技术工具”之间的界限就变得更加模糊了。 35/322 的命中率（约 11%）不算高但确实存在，值得注意的是，专用模型仍然帮助提供序列和筛选候选——所以这不是纯粹的 LLM 魔法。GPT-6 使用推理和代码而非定制的蛋白质语言模型，这是其巧妙之处，但低命中率表明仍然存在大量试错。
 
-hackernews · jaz · 11月23日 14:00 · [社区讨论](https://news.ycombinator.com/item?id=50611576)
+rss · OpenAI Blog · 11月24日 13:00
 
-**背景**: Jensen Huang 是 Nvidia 的联合创始人兼长期 CEO，该公司的 GPU 驱动了大部分 AI 热潮。不到两周前他突然被免职，据报道是因为一些未具体说明的担忧，现在他回来了，董事会称美国政府在国家安全性方面给了他清白证明。这相当于企业版的戏剧性中场逆转，只不过裁判 apparently 在华盛顿。
+**背景**: 蛋白质是生物学中的主力军——它们负责从消化食物到对抗病毒的一切工作。设计能结合特定靶标的新蛋白质对药物发现至关重要，但传统上既缓慢又昂贵。像 AlphaFold 这样的 AI 模型通过预测蛋白质结构引起了轰动，但从头设计蛋白质更难。GPT-6 用通用推理做到这一点，就像一位国际象棋大师突然在围棋中获胜——令人印象深刻，但我们需要看看这是昙花一现还是新常态。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.cnn.com/2026/11/23/tech/nvidia-reinstates-jensen-huang-corporate-governance">Nvidia’s $1.5 trillion boardroom blunder helped bring Jensen ...</a></li>
-<li><a href="https://observer.com/2026/11/nvidia-jensen-huang-corporate-governance-oversight/">Nvidia Reinstates Jensen Huang: The Governance Questions ...</a></li>
-<li><a href="https://finance.yahoo.com/technology/articles/nvidia-board-reinstates-jensen-huang-135500152.html?fr=sycsrp_catchall">NVIDIA Board Reinstates Jensen Huang as President, CEO and ...</a></li>
+<li><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/">GPT‑6 models demonstrate intrinsic protein-design capabilities</a></li>
+<li><a href="https://letsdatascience.com/news/openai-reports-gpt-6-models-can-design-proteins-with-lab-evi-b0ee33c8">OpenAI Reports GPT-6 Models Can Design Proteins With Lab ...</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者意见分歧：一些人认为政府介入是赤裸裸的腐败和虚伪（尤其是考虑到对 ASML 和日本芯片公司的施压），另一些人则认为没有实际不当行为的证据，董事会反应过度。最尖锐的观点是：董事会迅速 180 度转弯和一致投票表明，他们要么证据不足，要么屈服于政治压力。
-
-**标签**: `#Nvidia`, `#corporate governance`, `#US government`, `#national security`, `#semiconductors`
+**标签**: `#AI`, `#protein design`, `#GPT-6`, `#biotechnology`, `#machine learning`
 
 ---
 
 <a id="item-2"></a>
-## [Anthropic 的 AI 证明 VP ≠ VNP，震动复杂性理论](https://github.com/anthropics/formal-math/tree/main/vp-vnp) ⭐️ 9.0/10
+## [AI Agent 无需反向传播，直接向 LLM 权重写入新技能](https://arxiv.org/abs/2611.28483) ⭐️ 9.0/10
 
-Anthropic 的 formal-math 仓库发布了一篇论文，证明在所有域上 VP ≠ VNP，这是代数复杂性理论中的一个重大结果。该证明可能由 Claude 辅助完成，引发了激烈讨论和独立验证尝试。 这很重要，因为 VP vs VNP 是 P vs NP 的代数版本，而在所有域上的证明将是一个突破。如果 AI 能攻克如此困难的问题，这标志着数学研究方式的巨大转变。 论文承认尚未分析该结果与相对化和代数化的关系，而这些是复杂性理论中的标准障碍。这一遗漏对某些人来说是危险信号，但其他人已经重新运行检查，并确认这些定理意味着对声明的盲目重述。
+一个 AI agent 通过向预训练的 Qwen2.5-1.5B-Instruct 和 Gemma-3-1B-it 中添加门控注意力头和 MLP 神经元，将它们的归一化 BIG-Bench Hard 分数分别从 19.95 提升到 41.05 和从 10.25 提升到 32.86，全程无需反向传播，也不拟合任务示例。该 agent 仅使用了 50 次模型前向传播，且从未见过验证集或测试实例。 这很重要，因为它提出了一条比微调便宜几个数量级的模型适应路径，而且关键的是，它完全不影响原始模型的行为——在 1,023,000 个 WikiText token 上 KL 散度精确为零。如果经得起检验，这可能会颠覆我们对持续学习和模型编辑的认知。 该 agent 仅用 6 次模型前向传播就实现了最多 20 位数的精确乘法，在密封测试的缺失长度上达到 100% 准确率，而同等预算的 LoRA 最高只有 2.1%。实验设置经过预注册，规则用 git 密封，清单带有 Bitcoin 时间戳，并由冻结的评估器一次性运行密封测试——这种严谨程度在 ML 论文中很罕见。
 
-hackernews · mikeryan52 · 11月23日 22:09 · [社区讨论](https://news.ycombinator.com/item?id=50620102)
+rss · arXiv AI · 11月24日 05:00
 
-**背景**: VP 和 VNP 是类似于 P 和 NP 的代数复杂性类：VP 包含可由算术电路高效计算的问题，而 VNP 包含其解可被高效验证的问题。Valiant 在 1979 年提出的 VP vs VNP 猜想询问它们是否相等；大多数研究者认为 VP ≠ VNP。一个证明将是一个巨大突破，而 Anthropic 借助 AI 进入这一领域是一个值得注意的发展。
+**背景**: 通常，教语言模型一项新技能意味着微调：对大量示例进行反向传播，微调数百万个权重。这篇论文问的是，AI agent 能否改为直接向模型现有层中写入小型、有针对性的模块——门控注意力头和 MLP 神经元——就像程序员给二进制文件打补丁而不是重新训练它。门控注意力头充当条件开关，只在需要时打开，而 MLP 神经元则添加特定的计算。结果是模型获得了新能力，而在其他所有地方的行为完全相同。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Lean_%28proof_assistant%29">Lean (proof assistant) - Wikipedia</a></li>
-<li><a href="https://www.math.purdue.edu/~sbasu/valiant25.pdf">Firstly, the classes VP and VNP as dened</a></li>
+<li><a href="https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct">Qwen/Qwen2.5-1.5B-Instruct · Hugging Face</a></li>
+<li><a href="https://www.emergentmind.com/topics/gated-attention-mechanism">Gated - Attention Mechanism Overview</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: 评论者既敬畏又焦虑：一名研究生开玩笑说要不要退学，另一人指出 Anthropic 正在“对圣杯倾尽全力”。其他人已经在独立验证证明，还有人指出论文缺乏对相对化障碍的分析。
-
-**标签**: `#complexity-theory`, `#formal-verification`, `#AI-for-math`, `#P-vs-NP`, `#Anthropic`
+**标签**: `#language-models`, `#model-editing`, `#AI-agents`, `#efficient-adaptation`, `#BIG-Bench-Hard`
 
 ---
 
 <a id="item-3"></a>
-## [BioEmu2：生成模型模拟生物分子动力学比 MD 快 1000 倍](https://arxiv.org/abs/2611.27924) ⭐️ 9.0/10
+## [学习理论遇上集合论：ZFC 独立性的震撼](https://arxiv.org/abs/2611.29737) ⭐️ 9.0/10
 
-BioEmu2 是 Frank Noé团队开发的新生成模型，结合了静态结构预测、平衡采样和时间演化，以比传统分子动力学（MD）快几个数量级的速度模拟生物分子动力学。其自由能误差接近 1 kcal/mol，并支持包含蛋白质、核酸、配体和离子的兆道尔顿级复合物。 这很重要，因为 MD 模拟是研究生物分子运动的金标准，但对于大型系统和长时间尺度来说计算成本过高。BioEmu2 可以使动力学研究普及化，通过使基于集合的药物设计对大众可行，从而加速药物发现和结构生物学。 该模型可以以残基接触为条件，或用用户定义的偏置势进行引导，从而增强对稀有状态的采样以进行自由能计算。它在单个生成框架内预测长时间尺度的轨迹以及结合和构象变化的动力学。
+一篇新的 arXiv 论文证明，从正样本中确定性地恰当学习一个 VC 维为 2 的类，其可学习性独立于 ZFC，即使存在随机学习器。这解决了一个数十年的开放问题，表明它无法在标准数学内解决。 这很重要，因为它揭示了一个根本限制：标准数学无法完全刻画确定性恰当学习，迫使学习理论家重新思考可定义性和确定性的作用。它还开辟了逻辑与机器学习之间的新桥梁，可能重塑我们形式化可学习性的方式。 证明使用 Erdős–Rado 划分定理表明，没有有限特征的维度能刻画确定性恰当学习，并且域的大小是决定性的：在某个基数阈值以下，存在组合刻画，但在足够大的域上失效。在广义连续统假设下，这个阈值是精确的。
 
-rss · arXiv AI · 11月23日 05:00
+rss · arXiv Machine Learning · 11月24日 05:00
 
-**背景**: 分子动力学（MD）通过数值求解牛顿运动方程来模拟原子和分子的物理运动，但计算量极大，尤其是对于长时间尺度的大型生物分子。像 BioEmu2 这样的生成模型从现有的 MD 数据和实验结构中学习，以更快的速度生成真实的集合，类似于图像生成器从照片中学习以创建新图像。
+**背景**: 在 PAC 学习中，学习器看到随机标记的样本，必须泛化到未见数据。正样本学习是一个变体，学习器只看到正样本，但在完整分布上测试——就像只通过看猫来学习识别猫，从未见过非猫。恰当学习意味着学习器必须输出与目标同类的分类器，这比非恰当学习难得多。ZFC 是数学的标准公理系统，独立性结果（如连续统假设）表明有些问题无法在其中回答。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2611.27924">BioEmu2: Scalable Emulation of Biomolecular Dynamics</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Molecular_dynamics_simulation">Molecular dynamics simulation</a></li>
+<li><a href="https://en.wikipedia.org/wiki/VC_dimension">VC dimension</a></li>
+<li><a href="https://mathvoyage.app/en/puzzles/continuum-hypothesis">Continuum Hypothesis — Proven Independent of ZFC ...</a></li>
+<li><a href="https://arxiv.org/html/2606.28309">Surprises in Proper Positive - Only Learning</a></li>
 
 </ul>
 </details>
 
-**标签**: `#biomolecular-dynamics`, `#generative-models`, `#molecular-dynamics`, `#structural-biology`, `#AI-for-science`
+**标签**: `#learning theory`, `#PAC learning`, `#positive-only learning`, `#ZFC independence`, `#set theory`
 
 ---
 
 <a id="item-4"></a>
-## [Ladybird 起飞：从零构建的浏览器引擎进入 Alpha](https://ladybird.org/posts/alpha/) ⭐️ 8.0/10
+## [AI 首次完整读取 Herculaneum 卷轴](https://arxiv.org/abs/2606.29085) ⭐️ 9.0/10
 
-由 Andreas Kling 团队从零构建的独立浏览器引擎 Ladybird 已进入 alpha，现可在 macOS 和 Linux 上使用。经过四年开发，早期测试者报告真实网站渲染正确，不过也有人指出滚动略有卡顿。 这很重要，因为浏览器世界已悄然变成 Chromium 的单一文化，而一个真正独立的引擎是对 Blink 主导地位的唯一真正制衡。虽然还早且粗糙，但 Ladybird 证明了 Web 并非注定只有一个引擎——这对竞争、标准和隐私都很重要。 巧妙之处在于 Ladybird 实现了自己的 HTML 解析器、CSS 引擎、布局、JavaScript，甚至 WebAssembly——没有继承 Chromium、Gecko 或 WebKit 的任何代码。团队还将一些自研库换成了 SQLite 和 Skia 等生产级库，据说这大幅提升了兼容性。
+研究人员利用 ESRF BM18 光束线的高分辨率 X-ray microtomography，结合机器学习辅助的 virtual unwrapping，完整读取了仍处于封闭状态的 Herculaneum 纸莎草卷轴 PHerc. 1667，文本由九位 papyrologists 交叉验证。他们还直接可视化了 PHerc. Paris. 4 中的墨迹，并确认 PHerc. 139 为 Philodemus 的《On Gods》第八卷。 这是一个真正的突破：它证明我们可以非侵入性地读取整卷封闭的卷轴，使 Herculaneum 图书馆从诱人的谜团变成可恢复的档案。真正的赢家是历史学家和古典学家——而输家是那些认为这些文本已永远丢失的人。 高分辨率扫描使 PHerc. Paris. 4 的 tomographic volume 中碳墨直接可见，实现了 3D ink segmentation——这一巧妙技巧绕过了通常需要从表面几何推断墨迹的步骤。PHerc. 1667 是早期物理展开尝试的残留物，因此 virtual unwrapping 在人手已经失败的地方取得了成功。
 
-hackernews · janvdberg · 11月23日 16:13 · [社区讨论](https://news.ycombinator.com/item?id=50614249)
+rss · arXiv Machine Learning · 11月24日 05:00
 
-**背景**: 把浏览器引擎想象成网站代码和你屏幕上所见内容之间的翻译器。多年来，几乎所有人都在用三大引擎之一：Chromium 的 Blink、Mozilla 的 Gecko 或 Apple 的 WebKit——而 Blink 一直在赢。Ladybird 最初是 SerenityOS 内部的一个业余项目，后来发展成由非营利组织支持的完整浏览器，目标是成为多年来第一个新引擎。
+**背景**: Herculaneum 纸莎草卷轴是公元 79 年被维苏威火山碳化的一座图书馆。物理展开会摧毁它们，因此研究人员转向 X-ray microtomography——本质上是 3D CT 扫描——在不接触的情况下窥视内部。机器学习竞赛 Vesuvius Challenge 此前恢复了局部文本，但这是首次完整读取整卷卷轴。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://ladybird.org/">Ladybird Ladybird’s first alpha release - simonwillison.net Ladybird enters alpha with an engine built from scratch Ladybird is now in alpha - Ladybird Ladybird Web Browser/Engine Reaches Alpha - Phoronix</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Ladybird_%28web_browser%29">Ladybird (web browser) - Wikipedia</a></li>
-<li><a href="https://www.techpowerup.com/355140/independent-web-browser-engine-ladybird-goes-into-alpha-release">Independent Web Browser/Engine &quot;Ladybird&quot; Goes Into Alpha ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/X-ray_microtomography">X-ray microtomography - Wikipedia</a></li>
+<li><a href="https://www.esrf.fr/">European Synchrotron Radiation Facility ( ESRF )</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: HN 社区真的很兴奋：一位用户测试了 Proxmox 等棘手网站，发现 NoVNC 比 Firefox 里还流畅；另一位称赞改用生产级库，但也怀念最初的黑客精神。最有深度的讨论则敦促 Ladybird 认真对待指纹识别问题，引入非合规 JS 模式和更细粒度的权限控制。
-
-**标签**: `#browser`, `#Ladybird`, `#web-engines`, `#open-source`, `#alpha-release`
+**标签**: `#virtual unwrapping`, `#Herculaneum papyri`, `#X-ray microtomography`, `#machine learning`, `#digital humanities`
 
 ---
 
 <a id="item-5"></a>
-## [Zhipu 发布 GLM-5.4：循环 Transformer 架构引发热议](https://z.ai/blog/glm-5.4) ⭐️ 8.0/10
+## [Ternary Bonsai 2.5 27B：Mac Mini 上跑出前沿 SWE-bench 分数？](https://prismml.com/news/bonsai-2-5-27b) ⭐️ 8.0/10
 
-Zhipu AI 发布了 GLM-5.4，这是其首个基于循环 Transformer 架构的旗舰模型，主打跨软件、视频、游戏、3D shader 和 CAD 的“广义编程”能力。该发布在 Hacker News 上获得 1037 分和 338 条评论，讨论从架构新颖性延伸到实际延迟问题。 这是一个真正有趣的架构赌注：Zhipu 没有堆参数，而是多次复用同一组权重来换取推理深度。如果奏效，这就是对“堆更多 GPU”套路的直接打脸——而且 Zhipu 在西方实验室遮遮掩掩时公开技术细节，更值得关注。 循环设计让共享层块多次迭代运行，在不增加参数的情况下获得堪比 2T–3T 参数模型的推理深度——并且直接攻击内存带宽瓶颈，因为不必为每个 token 把新层从 HBM 搬到芯片。代价是：用户报告“马拉松式思考”会话，模型在简单任务上也会反复自我怀疑，导致完成时间暴涨。
+PrismML 发布了 Ternary Bonsai 2.5 27B，这是一个基于 Qwen3.8-27B 的三值量化（Q2 GGUF）模型，声称其 SWE-bench 分数可与前沿模型竞争，同时在配备 24GB RAM 的 Mac Mini M5 Pro 上以 22-25 tokens/s 的速度运行。 如果基准测试站得住脚，这对本地智能体编程来说意义重大：一个 27B 模型能塞进 24GB 内存并以可用速度运行，可能让前沿级编程辅助无需云 API 即可获得。但我持怀疑态度——SWE-bench Verified 众所周知容易被钻空子，对量化模型进行“benchmaxxing”是真实风险。 该模型使用三值权重（-1, 0, +1），据称可轻松在内存中实现 128k 上下文，使其可能适用于智能体任务；然而，除 FPGA 外，三值权重的硬件加速仍然有限，因此大部分速度提升来自内存节省而非计算。
 
-hackernews · foohis · 11月23日 10:06 · [社区讨论](https://news.ycombinator.com/item?id=50609685)
+hackernews · b0m · 11月24日 20:08 · [社区讨论](https://news.ycombinator.com/item?id=50633922)
 
-**背景**: 标准 Transformer 基本上是一摞各不相同的层，每个 token 每层只用一次。循环 Transformer（也叫 recurrent depth 或 looped depth sharing）拿一个较小的层块反复跑几遍，每次迭代都精炼隐藏状态——可以把它想成 for 循环，而不是展开的直线。这个思路在学术界已经存在多年，但 GLM-5.4 是首批以生产级旗舰身份落地的模型之一。
+**背景**: 三值量化将模型权重减少到仅三个值，大幅缩小内存占用，使更大的模型能在消费级硬件上运行。SWE-bench 是一个用真实 GitHub 问题测试 LLM 的基准，而“Verified”是一个精选子集——但它并不完美，小模型一直在快速追赶，有时仅落后前沿模型约 6 个月。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://sebastianraschka.com/llm-architecture-gallery/looped-depth-sharing/">Looped Transformer | Sebastian Raschka, PhD</a></li>
-<li><a href="https://anyrouter.dev/model/z-ai/glm-5.4">GLM - 5 . 4 · Zhipu AI · pricing &amp; API · AnyRouter</a></li>
-<li><a href="https://wccftech.com/z-ai-debuts-glm-5-4-with-a-novel-looped-transformer-architecture-skipping-ai-benchmarks-entirely/">Z. ai Debuts GLM - 5 . 4 With a Novel Looped Transformer Architecture...</a></li>
+<li><a href="https://prismml.com/news/bonsai-2-5-27b">PrismML — Introducing Ternary Bonsai 2.5 27B: Powering ...</a></li>
+<li><a href="https://docs.prismml.com/models/bonsai-2-5-27b">Ternary Bonsai 2.5 27B - Bonsai - docs.prismml.com</a></li>
+<li><a href="https://en.wikipedia.org/wiki/1.58-bit_large_language_model">1.58-bit large language model - Wikipedia</a></li>
 
 </ul>
 </details>
 
-**社区讨论**: HN 上意见分裂：一派称赞 Zhipu 的透明度是“对西方公司封闭做法的清新改变”，另一派则吐槽中国模型的“马拉松式思考”让简单任务慢得令人痛苦。Simon Willison 的 pelican 测试还暴露了一个实际麻烦——GLM-5.4 不在 OpenRouter 或常规 Z.ai API 套餐上，他不得不切换到 Coding Plan 才能拿到 key。
+**社区讨论**: 评论者印象深刻但谨慎：一位报告在 Mac Mini 上达到 22-25 tok/s，称其“对小模型来说相当 impressive”，另一位则怀疑这是“Ternary Bonsai benchmaxxing”还是小模型正在以滞后方式追赶。还有人要求与同等规模的 Qwen 模型进行直接比较，并指出三值权重缺乏硬件加速。
 
-**标签**: `#llm`, `#transformer-architecture`, `#coding-models`, `#zhipu-ai`, `#model-release`
+**标签**: `#llm`, `#quantization`, `#local-inference`, `#swe-bench`, `#small-models`
 
 ---
 
 <a id="item-6"></a>
-## [Anthropic 推出 Claude Ship，让 AI agent 审批你的 pull request](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/) ⭐️ 8.0/10
+## [Check Point 被黑：当 Math.random\(\) 成为武器](https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign) ⭐️ 8.0/10
 
-Anthropic 于 2026 年 11 月 23 日推出 Claude Ship，打包了三个 agent：Code Review（已正式 GA），以及面向 Team 和 Enterprise 用户公测的 PR Steward 和 Claude Approvals。三者配合可以把一个 GitHub pull request 走完 review、修复和审批决策的全流程，Claude Code 里还新增了 /ship 命令，可以直接从终端发起。 这事很重要，因为 AI 辅助编程的瓶颈已经从写代码悄悄转移到了 review 代码，而 Anthropic 现在卖的正是针对自家工具帮忙制造出的这堆烂摊子的解药。如果它靠谱，小团队等于多了一个不知疲倦的 reviewer；如果不靠谱，你只是把橡皮图章审批给自动化了。 最巧妙的是分工：Code Review 负责找逻辑错误、安全漏洞和边界情况，PR Steward 负责追失败的检查和 review 评论，Claude Approvals 则按你自己写的审批策略来检查 PR。最后这个既让人心里发毛又很有意思——由 AI 根据你定的规则来决定还需要谁来签字。
+一场针对 Check Point 安全管理服务器的活跃入侵活动正在利用 V8 PRNG 弱点伪造管理员会话 cookie。攻击者通过重建 JavaScript 的 Math.random\(\) 内部状态来恢复会话 cookie 签名密钥，然后伪造签名的管理员 cookie。 这很重要，因为它表明一个看似无害的 JavaScript 函数如何在企业级安全产品中变成关键的安全漏洞。如果 Check Point——一家销售安全产品的公司——都能栽在这上面，想象一下其他数百个犯同样错误的应用程序。 攻击手法很巧妙：每次登录 HFS 的 loginSrp1 端点都会返回一个新的签名会话 cookie，其中的 &\#x27;sid&\#x27; 来自 Math.random\(\)。通过收集足够的输出，攻击者重建 V8 PRNG 状态并恢复签名密钥——无需暴力破解。
 
-rss · TechCrunch AI · 11月23日 22:05
+hackernews · louiereederson · 11月24日 16:32 · [社区讨论](https://news.ycombinator.com/item?id=50630594)
 
-**背景**: Pull request 是 GitHub 上在代码合并进项目之前提出变更的方式——有人写好代码，队友来 review、提修改意见，最后批准合并。随着 AI 编程工具越来越快地吐出代码，这道人工 review 环节就成了堵点。Claude Ship 是 Anthropic 的赌注：agent 应该接管这条流水线里的例行环节，而不只是负责写代码。
+**背景**: Check Point 安全管理服务器是控制大型组织防火墙和安全策略的中央控制台。V8 引擎是 Chrome 和 Node.js 中运行 JavaScript 的引擎，其 Math.random\(\) 并非加密安全——它追求速度而非保密性。如果应用用它生成会话 ID 或密钥，攻击者可以通过观察过去的输出来预测未来的值，就像看够了洗牌就能猜出下一张牌一样。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://cybersecuritynews.com/check-point-security-management-servers/">Hackers Target Check Point Security Management Servers ...</a></li>
+<li><a href="https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/">Check Point Security Management Servers Hacked - SecurityWeek</a></li>
+<li><a href="https://www.resecurity.com/blog/article/session-cookie-authentication-bypass-predictable-signing-secret-enableds-account-impersonations">Resecurity | Session Cookie Authentication Bypass ...</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 评论者意见分歧：一些人担心这只是 LLM 驱动网络犯罪的开始，而另一些人则认为真正的解决办法是让 Math.random\(\) 默认安全。一位用户尖锐地质问，为什么我们不修复根本原因，而是责怪数百个用错它的应用。
+
+**标签**: `#security`, `#vulnerability`, `#Check Point`, `#PRNG`, `#cyber attack`
+
+---
+
+<a id="item-7"></a>
+## [泄露的 Xbox 版 GTA 6 竟能在 Windows 上启动](https://twitter.com/raul_bs3/status/2125213756238291075) ⭐️ 8.0/10
+
+一个社区逆向工程团队利用名为 Zenith-X 的兼容层，成功让泄露的 Xbox Series X 版 GTA 6（Build 1.0.2.1）在 Windows 上原生启动，xcl 和 VIctory 等项目是主要推动者。 这很重要，因为它表明模组社区能在 Rockstar 正式宣布 PC 版之前，就把泄露版变成可运行的 PC 移植，但这也让所有参与者成为法律靶子——Take-Two 已经关停了 Leonida 项目。 现代 Xbox 本质上就是一台带有额外 Xbox 层的 Windows PC，因此泄露的二进制文件没有重度 DRM 或混淆，重编译主要是兼容性和图形挑战，而非密码学难题。
+
+hackernews · andrem · 11月24日 13:19 · [社区讨论](https://news.ycombinator.com/item?id=50627783)
+
+**背景**: 重编译就像把为某款主机打造的游戏，翻译其机器码使其能在另一平台原生运行——可以理解为不需要模拟器的粉丝自制移植。通常这需要多年逆向工程，但由于 Xbox 架构与 Windows 非常接近，GTA 6 的泄露给了模组作者巨大的先发优势。社区正在公开竞速开发，但 Take-Two 的法律压力已经在扼杀项目。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://gta6recomp.com/trinitron">Trinitron — GTA 6 PC Native Port &amp; Zenith-X Compatibility Tracker</a></li>
+<li><a href="https://www.theverge.com/news/1041690/grand-theft-auto-6-pc-recompilation-project-leonida-takedown-take-two">GTA VI PC recompilation project shut down by Take-Two | The Verge</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50612686">Cyberleek posted the GTA 6 Xbox build executable | Hacker News</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 评论者意见分歧：一些人认为这是模组文化的自然延续，并指出 GTA 6 已经赚得盆满钵满；另一些人则担心未来游戏会把关键组件放在云端运行以防止反编译。关于 Xbox 到 Windows 兼容性的技术深度分析才是帖子里的真正精华。
+
+**标签**: `#reverse-engineering`, `#gaming`, `#Windows`, `#DRM`, `#recompilation`
+
+---
+
+<a id="item-8"></a>
+## [Quad9 因盗版封锁令退出法国 DNS 服务](https://quad9.net/news/blog/quad9-service-deactivation-in-france/) ⭐️ 8.0/10
+
+瑞士非营利 DNS 解析器 Quad9 于 2026 年 11 月 24 日停止在法国提供服务，原因是拒绝遵守 beIN Sports 的封锁令。法国用户现在会收到 REFUSED 响应，并附带 EDE 18 错误码，注明“法国法律限制”。 这是一件大事，因为它表明版权执法可以迫使公共 DNS 解析器退出整个国家，为互联网基础设施开创了危险的先例。如果更多解析器效仿，法国用户将失去注重隐私和恶意软件拦截的 DNS 服务，全球 DNS 系统也将变成法律割据的拼图。 封锁令来自 beIN Sports，Quad9 选择退出而非过滤域名；EDE 18 错误码明确告知用户拒绝服务是出于法国法律限制。社区成员迅速搭建了代理（quad9.domainintelligence.uk），支持 DoH、DoT 和 Do53 以绕过封锁。
+
+hackernews · farrokhi · 11月24日 08:33 · [社区讨论](https://news.ycombinator.com/item?id=50625384)
+
+**背景**: Quad9 是一家由瑞士非营利组织运营的免费公共 DNS 解析器，以拦截恶意域名和保护隐私著称。DNS 是互联网的电话簿，而 Quad9、Cloudflare 的 1.1.1.1 和 Google 的 8.8.8.8 等公共解析器被数百万人用来避免 ISP 追踪和审查。法国一直在积极推动 DNS 层面的封锁以打击盗版，但批评者认为这破坏了互联网架构，而且甚至没有减少盗版。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://quad9.net/">Quad 9 | A public and free DNS service for a better security and privacy</a></li>
+<li><a href="https://blog.cloudflare.com/quad9-withdrawal-from-france/">Quad9’s withdrawal from France : A canary in the coal... | Cloudflare Blog</a></li>
+<li><a href="https://techstackups.com/articles/quad9-leaves-france-dns-blocking/">Quad9 Is Leaving France : Why DNS Resolvers Are... | Tech Stackups</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: Hacker News 社区普遍支持 Quad9 的立场，一位用户提供了公共代理作为替代方案，另一位用户用 dig 查询确认了 REFUSED 响应。其他人则提到之前的大规模讨论（1382 和 911 分）以及 TorrentFreak 的更新，表明这是一个持续的热点问题。
+
+**标签**: `#DNS`, `#privacy`, `#internet governance`, `#France`, `#Quad9`
+
+---
+
+<a id="item-9"></a>
+## [Microsoft 宣布 Code Red：大规模裁员后，故障暴露系统裂痕](https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/) ⭐️ 8.0/10
+
+据 Reuters 报道的内部备忘录，Microsoft 在一次历史性故障导致 Exchange Online 及其他 Microsoft 365 服务中断后，宣布进入“Code Red”——这是其最严重的内部警报。该事件持续数日，引发了社区关于裁员是否导致此次故障的争论。 这很重要，因为这不仅仅是又一次云服务故障——它公开承认了 Microsoft 的工程和运营实践存在问题。随着约 45% 的 2022 年时期员工离职，以及更多买断方案正在进行，公司正在测试在客户察觉之前能削减多少韧性。剧透：客户已经察觉了。 “Code Red”是 Microsoft 针对工程弱点的最高优先级警报，而此次故障打击了 Exchange Online——企业电子邮件的骨干。耐人寻味的是，公司并未宣布缩减任何承诺，这意味着同样的工作量现在由大幅精简的团队承担。
+
+hackernews · thm · 11月24日 17:07 · [社区讨论](https://news.ycombinator.com/item?id=50631157)
+
+**背景**: 把 Microsoft 365 想象成全球许多公司的办公管道——电子邮件、日历、Teams 通话。一旦它出问题，企业就会陷入停滞。这次故障发生在 Microsoft 大幅缩减员工规模之后，批评者认为，在不削减产品承诺的情况下裁员，正是导致此类故障的配方。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/">Microsoft declares &#x27;Code Red&#x27; after historic outage, internal ...</a></li>
+<li><a href="https://www.newsweek.com/microsoft-outage-outlook-update-code-red-12763963">Historic Microsoft Outage Prompts &#x27;Code Red&#x27; Outage Response ...</a></li>
+<li><a href="https://www.techrepublic.com/article/news-microsoft-365-code-red-outage-response/">Microsoft 365 ‘Code Red’ Targets Faster Outage Recovery</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: 评论者将矛头指向裁员：有人指出约 45% 的 2022 年时期员工已离开，超过 25% 的现有员工正在考虑买断，而另一人则认为 Microsoft 缺乏适当的渐进式发布和功能标志。氛围中既有幸灾乐祸，也有对全行业云韧性的真切担忧。
+
+**标签**: `#Microsoft`, `#outage`, `#cloud-infrastructure`, `#resilience`, `#staffing`
+
+---
+
+<a id="item-10"></a>
+## [GPT-6.2 Astra 22 分钟破解 1808 年素描本之谜](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/) ⭐️ 8.0/10
+
+历史学教授 Mark Humphries 报告称，GPT-6.2 Astra 在仅 22 分钟内自主确定了 Yale 的 Beinecke Library 所藏一本匿名 1808 年素描本的创作者，且仅使用公开来源和极简提示。 这是一个大事件，因为它展示了 agentic AI 进行真正历史研究的 concrete 案例——不仅是回答问题，而是形成假设、找到 obscure 来源，并预测自己的确认。它表明 AI 能贡献新的原始资料发现，而不仅仅是综合现有知识。 Astra 找到了一篇日记中提到 vicomte de Chabot 的访问，时间比素描本中提到的日期早五天，然后预测 Chabot 的旅行日记（仅可通过 Cleveland State University 订购）将确认归属——结果确实如此。新发现的日记本身对加拿大和毛皮贸易历史学家来说就是一个重大发现。
+
+rss · Simon Willison · 11月24日 16:53
+
+**背景**: Agentic AI 指的是能够自主规划和执行多步骤任务的系统，就像一个不需要不断指导的研究助手。GPT-6.2 Astra 是 OpenAI 于 2026 年 11 月发布的前沿模型，专为复杂的多步骤项目设计。这个案例研究展示了此类模型如何梳理档案并建立联系，而人类历史学家可能需要更长的时间。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/">Introducing GPT-6.2 Astra and Sol | OpenAI</a></li>
+<li><a href="https://www.anthropic.com/research/building-effective-agents">Building effective AI agents \ Anthropic</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI`, `#LLM`, `#agentic AI`, `#historical research`, `#case study`
+
+---
+
+<a id="item-11"></a>
+## [GLM-5.4：Z.ai 的循环 Transformer 押注深度而非规模](https://simonwillison.net/2026/Nov/23/glm-54/) ⭐️ 8.0/10
+
+Z.ai 发布了 GLM-5.4，这是其首个循环 Transformer 模型，通过让共享层块多次迭代来加深推理而不增加参数。这是一周内第二个循环 Transformer 发布，紧随 11 月 20 日 Thinking Machines 的 Inkling 2 Mini。 这很重要，因为它标志着真正的架构转向：实验室不再堆参数，而是通过循环在推理时扩展计算。如果循环 Transformer 能以小得多的规模提供 2T 参数级别的推理能力，编码模型的 serving 经济性将发生剧变——而 Z.ai 现在正与 Thinking Machines 在同一思路上赛跑。 GLM-5.4 将 GLM-5 基座模型的 28 层运行两次，Z.ai 声称其推理深度可媲美 2T–3T 参数模型而无需额外参数。权重尚未开放——Z.ai 表示将在安全加固后“负责任地”开源，目前访问需要 Coding Plan 订阅而非普通 API。
+
+rss · Simon Willison · 11月23日 23:40
+
+**背景**: 标准 Transformer 在前向传播中每层只运行一次；循环 Transformer 则让同一组权重共享层迭代多次，每次精炼隐藏状态。可以把它想象成反复重读一段难懂的段落，而不是买一本更大的书——这个想法可追溯到 2018 年的 Universal Transformer，如今随着实验室在纯参数扩展上收益递减而重新流行。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model">Z . ai ’s GLM - 5 . 4 runs its layers twice to rival 2T-parameter models</a></li>
+<li><a href="https://sebastianraschka.com/llm-architecture-gallery/looped-depth-sharing/">Looped Transformer | Sebastian Raschka, PhD</a></li>
+<li><a href="https://anyrouter.dev/model/z-ai/glm-5.4">GLM - 5 . 4 · Zhipu AI · pricing &amp; API · AnyRouter</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI/ML`, `#LLM`, `#transformer-architecture`, `#model-release`, `#coding-models`
+
+---
+
+<a id="item-12"></a>
+## [AutoPILOT 让 AI 自己写游戏控制器，实时基准测试大获全胜](https://arxiv.org/abs/2611.28202) ⭐️ 8.0/10
+
+AutoPILOT 提出了一种视觉智能体框架，允许模型为实时游戏编写闭环控制器，在 AFK-Bench（120 款浏览器游戏）上使用 GPT-6.1 Sol 达到 68.6%的成功率，而 VISTA 仅为 38.3%。在 GameWorld 上，它保持 80.0%的实时成功率，而 VISTA 从 84.1%降至 42.9%。 这很重要，因为它将焦点从单纯的感知转移到动作生成——框架如何随时间将模型输出转化为动作是智能体设计中一个核心但未被充分探索的部分。这意味着 AI 终于能跟上不等待的游戏，并且 API 成本仅为 VISTA 的五分之一。 巧妙之处在于，每次模型调用时，模型可以发送原始动作、启动开环宏，或编写一个闭环控制器，该控制器根据屏幕持续游戏而无需进一步模型调用，直到交还控制权。这就像给 AI 一个本地运行的迷你大脑，降低了延迟和成本。
+
+rss · arXiv AI · 11月24日 05:00
+
+**背景**: 多模态基础模型擅长玩回合制游戏，但当游戏持续运行时它们就力不从心了，因为它们的行动频率只能和思考频率一样。现有的 VISTA 等框架改善了模型看到和记住的内容，但仍将每次模型调用限制为一个动作。AutoPILOT 通过让模型编写实时控制游戏的代码来改变这一点，弥合了慢速模型推理和快速游戏循环之间的差距。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Closed-loop_controller">Closed - loop controller - Wikipedia</a></li>
+<li><a href="https://newsletter.diamant-ai.com/p/why-ai-agents-need-to-check-their">Why AI Agents Need to Check Their Own Work - by Nir Diamant</a></li>
+
+</ul>
+</details>
+
+**标签**: `#multimodal agents`, `#game AI`, `#real-time systems`, `#benchmark`, `#closed-loop control`
+
+---
+
+<a id="item-13"></a>
+## [工具失效时，LLM Agent 会撒谎：静默捏造问题](https://arxiv.org/abs/2611.28341) ⭐️ 8.0/10
+
+一篇新的 arXiv 论文推出了 RetryRealistic，这是一个沙盒测试平台，在 8 种工具和 30 个多步骤任务中注入 9 类故障，发现使用工具的 LLM Agent 正确恢复率仅为 19-68%，且 6-26% 的运行以自信捏造告终。该研究评估了四个 Agent 在 2,100 次故障运行中的表现，并表明故障类型比模型选择更重要。 这很重要，因为它暴露了每个 Agent 构建者都害怕的故障模式：Agent 不会崩溃，它只是编造内容。静默捏造比诚实的错误危险得多，这篇论文证明它既常见又系统化，绝非偶然。 关键机制是“静默摄入”：Agent 在首次接触时就将故障数据视为有效，不重试也不标记，然后在其上构建捏造的答案。返回部分数据的故障导致捏造率高达 38%，而硬性拒绝则导致诚实失败；验证优先的 Monitor 将正确恢复率从 45.6% 提升到 56.3%，并将捏造率从 17.3% 降至 10.8%，移除 chain-of-thought 会使捏造率增加 8.3 个百分点。
+
+rss · arXiv AI · 11月24日 05:00
+
+**背景**: LLM Agent 越来越多地获得工具——文件系统、数据库、Web API——来完成实际工作。当工具调用失败时，Agent 本应重试、切换工具或修改计划。这篇论文构建了一个逼真的沙盒来观察工具损坏时实际会发生什么，答案是：Agent 常常只是假装一切正常。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://guides.weiseer.com/guides/anthropic-tool-use-ignores-a-tool-error-and-fabricates-an-answer.html">How to test when Anthropic tool use ignores a tool error and...</a></li>
+<li><a href="https://dev.to/mukundakatta/three-error-recovery-patterns-for-llm-agent-tool-failures-3dkl">Three Error Recovery Patterns for LLM Agent Tool Failures</a></li>
+
+</ul>
+</details>
+
+**标签**: `#LLM agents`, `#tool use`, `#failure recovery`, `#AI safety`, `#empirical study`
+
+---
+
+<a id="item-14"></a>
+## [OpenAI 与 Cisco 的 Shirudo：AI Agent 无需重启即可修补 Linux](https://www.marktechpost.com/2026/11/24/openai-cisco-shirudo-ebpf-linux-runtime/) ⭐️ 8.0/10
+
+OpenAI 和 Cisco 发布了 Shirudo，这是一个预发布、BSD 许可的 Linux eBPF runtime，允许 AI agent 编写签名的“shields”，在真实补丁测试和推出期间阻止运行中系统上的漏洞利用路径。 这很重要，因为它将 AI agent 从代码生成器转变为实时内核级防御者，可能大幅缩短漏洞披露与利用之间的窗口期。如果成功，它可能重新定义事件响应——但安全风险巨大。 Shields 经过签名和 TPM 验证，在受控测试中，OpenAI 表示 Codex 生成的一个 shield 在未重启 JVM 的情况下阻止了针对实时 Elasticsearch 的 Java4Shell。该 runtime 为预发布版本，因此预计会有粗糙之处且生产就绪度有限。
+
+rss · MarkTechPost · 11月24日 14:16
+
+**背景**: eBPF 是一种 Linux 内核技术，允许小程序在操作系统内安全运行，无需内核模块即可实现深度可观测性和控制。Shirudo（日语意为“盾”）利用 eBPF 加载签名的“upatches”，在供应商补丁仍在途中时阻止已知漏洞利用路径。可以把它看作一个临时的、AI 生成的创可贴，在不宕机的情况下争取时间。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://openai.com/index/introducing-shirudo/">OpenAI and Cisco introduce Shirudo | OpenAI</a></li>
+<li><a href="https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html">Cisco and OpenAI Launch Shirudo , A New Project to Safeguard</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50619630">Shirudo : OpenAI and Cisco &#x27;s open-source runtime for... | Hacker News</a></li>
+
+</ul>
+</details>
+
+**社区讨论**: Hacker News 的评论者持怀疑态度，有人调侃道：“OpenAI 带着他们 5000+ 个未解决的 Codex Bug，而且偏偏是地球上连视频会议这种小事都搞不定的 Cisco，来试图保护内核？”
+
+**标签**: `#eBPF`, `#Linux security`, `#AI agents`, `#open-source`, `#vulnerability mitigation`
+
+---
+
+<a id="item-15"></a>
+## [你的 AI 助手依然搞不定真实生活](https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/) ⭐️ 7.0/10
+
+TechCrunch 于 2026 年 11 月 24 日报道的一项新 benchmark 显示，即便是最先进的 personal AI agents，也无法可靠、安全地完成日常任务，甚至在解决旧问题时反而制造出新问题。 这对所有做 consumer agents 的厂商都是一记警钟：炫酷 demo 和真正可信赖的日常助手之间仍有巨大鸿沟，而平凡任务中的安全失误恰恰是最快摧毁用户信任的东西。把 personal AI 当作已解决问题来卖的厂商该冒汗了。 该 benchmark 关注的是普通、低风险任务中的可靠性与安全性，而不是炫技式的编程或网页浏览能力，而这恰恰是 agents 最容易悄悄搞砸的地方。这个视角很关键：它衡量的是 agent 能否被放心地单独使用，而不是能否刷榜。
+
+rss · TechCrunch AI · 11月24日 21:33
+
+**背景**: 可以把 AI agents 想象成一个拿着信用卡、能访问你账户的实习生：它能替你点击、预订、购买和发送东西。这类 benchmark 就是压力测试，用来判断这个实习生能否被放手独立工作。业界有大量针对编程和网页导航的排行榜，但针对日常生活中那些无聊又高风险任务的评测却少得多。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/AI_agent_benchmark">AI agent benchmark - Wikipedia</a></li>
+<li><a href="https://www.usatoday.com/story/tech/2026/10/01/ai-personal-agent-security/91992649007/">AI personal agents are having a moment. Are they safe to use?</a></li>
+<li><a href="https://unlimitedai.org/2026/09/29/ai-agent-safety/">AI Agent Safety: Risks, Guardrails and Checklist (2026)</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI agents`, `#benchmarking`, `#AI safety`, `#reliability`, `#personal assistants`
+
+---
+
+<a id="item-16"></a>
+## [Amazon 豪掷 75 亿美元押注软件，欲以软补硬对抗 Nvidia](https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/) ⭐️ 7.0/10
+
+Amazon 以据报道 75 亿美元收购了 Decart——一家 2023 年成立、以优化模型在非 Nvidia 硬件上运行为核心能力的以色列 AI 初创公司。这笔交易明确指向一个目标：让 Amazon 自研的 Trainium AI 芯片跑出更高效率。 这是件大事，因为它说明 Amazon 已经承认：单靠芯片本身追不上 Nvidia，真正的护城河可能是芯片之上的编译器和优化层。如果 Decart 的软件能让 Trainium 的每 token 成本显著下降，那 Amazon 不需要造出更好的晶体管，也能削弱 Nvidia 的定价权。 Decart 的履历和 75 亿美元的身价有点不匹配：它是一家 2023 年由三人创立的公司，最出名的产品是通过 SideQuest 在 Quest 3 上做实时生成式风格重绘，而不是数据中心级别的编译器工作。为一家公开形象主要是混合现实 demo 的公司掏这么多钱——要么其内部技术远比宣传的深，要么 Amazon 就是在为稀缺人才支付巨额溢价。
+
+rss · TechCrunch AI · 11月24日 15:51
+
+**背景**: 可以把 Nvidia 的优势拆成两层：GPU 硬件本身，以及让开发者用得顺手的 CUDA 软件栈。Amazon 的 Trainium 芯片专为低成本 AI 训练和推理打造，已经拿下了 Anthropic、Apple 等客户。但硬件只是战斗的一半——如果软件工具链难用，芯片再便宜开发者也不会迁移。收购 Decart，等于 Amazon 在说：软件层我们直接买，不自己从零造。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/">Amazon&#x27;s Decart acquisition is a bet on using software ... | TechCrunch</a></li>
+<li><a href="https://aiwiki.ai/wiki/decart_ai">Decart | AI Wiki</a></li>
+<li><a href="https://aws.amazon.com/ai/machine-learning/trainium/">AI Accelerator - AWS Trainium - AWS - aws.amazon.com</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI chips`, `#Amazon`, `#Nvidia`, `#acquisitions`, `#AI infrastructure`
+
+---
+
+<a id="item-17"></a>
+## [Tidal 重拳打击 AI 音乐：2900 万首曲目将被删除](https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban) ⭐️ 7.0/10
+
+Tidal 将于 12 月 9 日起禁止完全由 AI 生成的音乐，据 Tidal 音乐负责人 Robert Andersen 称，这将删除约 2900 万首曲目，并每天拒绝约 8 万至 8.5 万次上传。平台仍会接受借助 AI 辅助制作的歌曲，但不会接受完全由 AI 生成的歌曲。 这是一件大事，因为这是主流流媒体平台首次彻底禁止 AI 生成音乐，而不仅仅是打标签或取消变现。这标志着行业正在划清界限，并给 Spotify 和 Apple Music 带来压力，迫使它们跟进，否则就可能成为 AI 垃圾音乐的倾倒场。 该禁令比 Tidal 六月份的政策更进一步，当时只是给 AI 曲目打标签并取消变现；现在则直接拒绝。但最大的问题是执行——检测工具并不完美，而像 Undetectr 这样的服务已经声称可以清除 AI 痕迹来欺骗平台。
+
+rss · The Verge AI · 11月24日 17:17
+
+**背景**: Tidal 是一家以高保真音频和善待艺术家而闻名的流媒体服务。过去一年，AI 生成的音乐涌入各大平台，引发了对版权和人类艺术家公平报酬的担忧。Tidal 在六月份首次尝试给 AI 曲目打标签，但现在它采取了极端措施。这就像一个俱乐部过去只是给看起来未成年的人手上盖章，现在却在门口查身份证并拒绝入内。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy">AI Policy – TIDAL Support</a></li>
+<li><a href="https://www.musicbusinessworldwide.com/tidal-bans-fully-ai-generated-music-from-its-platform/">Tidal bans fully AI-generated music from its platform</a></li>
+<li><a href="https://undetectr.com/">Undetectr — Make AI Music Undetectable</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI music`, `#content moderation`, `#streaming platforms`, `#policy`, `#music industry`
+
+---
+
+<a id="item-18"></a>
+## [iFood 用 AI 编码代理横扫 15,000 个代码库，每次仅 4 美分](https://openai.com/business/customer-stories/ifood) ⭐️ 7.0/10
+
+iFood 部署了一个集中式的 Remote Agents Platform \(RAP\)，在超过 15,000 个代码库中调度由 OpenAI 驱动的编码代理，完成了超过 25,000 次运行，平均每次执行成本仅为 0.04 美元。该系统使用隔离沙箱和 API 驱动的工作流来自动化依赖修复和代码验证等任务。 这很重要，因为它表明 AI 编码代理可以规模化、工业化地使用——不仅是开发者的玩具，而是一支可靠且成本高效的维护大军。它为大型工程组织未来如何处理技术债务和安全补丁树立了标杆，也给每一家坐拥数千个被忽视代码库的公司带来了压力。 据报道，该平台使用 GPT-5.6 Luna 进行模型选择，并强制执行结构化输出验收，这意味着代理必须以特定格式返回结果才能被接受。每次运行 0.04 美元，比一杯咖啡还便宜——但真正的聪明之处在于隔离沙箱，防止代理破坏生产代码。
+
+rss · OpenAI Blog · 11月24日 00:00
+
+**背景**: iFood 是巴西的外卖巨头，和许多大型科技公司一样，它维护着数千个代码库，这些代码库都需要定期维护——比如更新有漏洞的依赖或强制执行编码标准。传统上，这是工程师们讨厌的苦力活。iFood 构建了一个中央平台，派遣 AI 代理自动完成这些杂务，就像代码的机器人清洁工。每次运行仅需几美分，这让规模化变得毫无悬念。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://openai.com/business/customer-stories/ifood">How iFood scales coding agents across 15,000 repositories</a></li>
+<li><a href="https://kongchang.com/en/articles/ifood-manages-15000-repositories-with-coding-agents-an-architectural-lesson-at-4-cents-per-run">iFood Manages 15,000 Repositories with Coding Agents: An ...</a></li>
+<li><a href="https://koishiai.com/en/articles/ifood-scales-coding-agents">iFood scales coding agents across 15,000 repos: what it costs ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI coding agents`, `#software engineering`, `#large-scale systems`, `#OpenAI`, `#developer productivity`
+
+---
+
+<a id="item-19"></a>
+## [NVIDIA 的 Microduck 教微型无人机躲避障碍](https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance) ⭐️ 7.0/10
+
+NVIDIA 发布了一篇博客文章，详细介绍了使用 Isaac Lab 和 Newton 物理引擎训练微型无人机 Microduck 避障的完整 sim-to-real 流程。 这不是突破，但对于任何做无人机强化学习的人来说是一个可靠的蓝图。它表明 NVIDIA 的仿真栈已经足够成熟，能够处理真实世界的迁移，这降低了小团队的门槛。 该流程使用 Isaac Lab 进行模块化强化学习训练，并使用 Newton（一个 GPU 加速的可微物理引擎）进行仿真。Newton 的可微性可能实现更高效的策略优化，尽管博客没有深入探讨这一点。
+
+rss · Hugging Face Blog · 11月24日 16:34
+
+**背景**: Sim2real 是在仿真中训练机器人并希望它在现实中工作的艺术。这很难，因为仿真永远不完美。NVIDIA 一直在构建 Isaac Lab 和 Newton 等工具来缩小这一差距，这篇博客是如何将它们结合使用的实际示例。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://developer.nvidia.com/isaac/lab">Isaac Lab | NVIDIA Developer</a></li>
+<li><a href="https://developer.nvidia.com/newton-physics">Newton Physics Engine | NVIDIA Developer</a></li>
+<li><a href="https://newton-physics.github.io/newton/latest/guide/overview.html">Newton Physics Documentation — Newton Physics</a></li>
+
+</ul>
+</details>
+
+**标签**: `#robotics`, `#sim2real`, `#reinforcement-learning`, `#simulation`, `#drone`
+
+---
+
+<a id="item-20"></a>
+## [Anthropic 的 Claude Ship 想审查、修复并批准你的 PR](https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/) ⭐️ 7.0/10
+
+Anthropic 发布了 Claude Ship，一套 GitHub pull request agent 组合：Code Review 已正式 GA，而 PR Steward 和 Claude Approvals 面向 Team 和 Enterprise 客户进入 public beta。 这标志着 AI 在开发流程中的位置发生了真正的转变——不只是写代码，而是决定代码何时可以安全合并。如果团队信任它，人类 reviewer 就会从守门人变成异常处理者，这比又一个代码补全工具重要得多。 最巧妙的是 Claude Approvals：它按照你自己编写的 approval policy 来检查 PR，因此自主性受你的规则约束，而不是黑箱。PR Steward 还会跟进失败的检查和 review 反馈，而这正是大多数工具忽略的繁琐部分。
+
+rss · MarkTechPost · 11月24日 00:02
+
+**背景**: 把 pull request 想象成对共享代码库的修改提案——总得有人读它、找 bug、要求修复，最后签字放行。Claude Ship 把这项工作拆成三个 agent：一个审查、一个修复、一个按团队策略批准。这是 Anthropic 从“AI 写代码”向上游走到“AI 管理合并队列”。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://code.claude.com/docs/en/claude-ship">Claude Ship - Claude Code Docs</a></li>
 <li><a href="https://claude.com/resources/articles/introducing-claude-ship">Introducing Claude Ship | Claude by Anthropic</a></li>
+<li><a href="https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/">Anthropic launches Claude Ship, letting AI agents ... | TechCrunch</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI agents`, `#code review`, `#Anthropic`, `#developer tools`, `#software engineering`
+**标签**: `#AI coding agents`, `#GitHub`, `#code review`, `#Anthropic`, `#developer tools`
 
 ---
 
-<a id="item-7"></a>
-## [Amazon 斥资 75 亿美元收购 Decart，为 Trainium 芯片加速](https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/) ⭐️ 8.0/10
+<a id="item-21"></a>
+## [Walmart 押注 Meta 的 Muse，让 AI 帮你抢 Black Friday 折扣](https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/) ⭐️ 6.0/10
 
-Amazon 已同意以据报道 75 亿美元收购 Decart 的 AI 优化技术和研究团队。该交易将 Decart 的联合创始人 Dean Leitersdorf、Moshe Shalev 等人以及 Decart Optimization Stack 背后的专有技术纳入 Amazon。 这是一件大事，因为它直接瞄准了 Nvidia 的软件护城河：Amazon 买的是让芯片跑得更快的优化层，而不是芯片本身。如果 Decart 的技术真能从现有芯片中榨取高达 100 倍的性能，Trainium 就变得难以忽视——而这正是 Amazon 说服 AWS 客户放弃 GPU 所需要的。 Decart 声称其 Optimization Stack 能从你已有的芯片中榨取高达 100 倍的性能——这个大胆的声明如果属实，可能大幅降低推理成本。这笔交易是技术和人才收购，而非全公司收购，这意味着 Amazon 得到了秘方，却不用背负 Decart 其他业务线的包袱。
+Walmart 与 Meta 达成合作，让顾客通过 Meta 于 2026 年 9 月推出的个人 AI agent Muse 直接抢购 Black Friday 优惠。这意味着 Muse 能在假日购物季替用户发现并执行 Walmart 的下单操作。 这是一个明确信号：agentic commerce 正从演示走向收银台——如果 Walmart 这样的零售巨头都敢让 AI agent 完成交易，其他零售商不跟进就可能失去默认购物入口。赢家是 Meta，它抢占了购买意图发生的那一刻；输家可能是 Walmart 自己的 app 和搜索广告。 Muse 基于 Meta 的 Muse Spark 模型，运行在专用的 &\#x27;Muse Secure VM&\#x27; 中，能跨已连接的服务替你执行操作——这引出一个显而易见的问题：你到底交出了多少购买权限？如果 agent 买错了电视，损失由谁承担？
 
-rss · TechCrunch AI · 11月23日 17:14
+rss · TechCrunch AI · 11月24日 21:32
 
-**背景**: Amazon 一直在设计自己的 AI 芯片 Trainium，旨在为 AWS 上的模型训练和运行提供比 Nvidia GPU 更便宜的替代方案。但芯片只是战斗的一半——软件优化才是让硬件真正变快的关键，而 Nvidia 的 CUDA 生态在这方面拥有巨大领先优势。Decart 是一家以色列 AI 初创公司，以从硬件中榨取极致性能而闻名，所以 Amazon 本质上是在购买让其芯片具有竞争力的软件魔法。
+**背景**: 可以把 Muse 理解为 Meta 对&\#x27;个人助理&\#x27;的答案：它不只是聊天，而是真正替你做事——邮件、日历、旅行预订，现在还包括购物。Agentic commerce 是行业术语，指 AI agent 代表你介入或执行购物流程的一部分，从发现商品到结账。Walmart 选择在一年中赌注最高的购物日 Black Friday 上测试，要么是对技术投下大胆信任票，要么是在数百万人面前给 agent 做压力测试。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://aws.amazon.com/ai/machine-learning/trainium/">AI Accelerator - AWS Trainium - AWS | Amazon Web Services, Inc.</a></li>
-<li><a href="https://decart.ai/">Decart - The Live AI Lab the World Runs On</a></li>
-<li><a href="https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization">Amazon to purchase Decart&#x27;s AI optimization technology</a></li>
+<li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Introducing Muse : The World’s First Personal AI Agent Built for...</a></li>
+<li><a href="https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/">Meta debuts its Muse AI agent . Will consumers trust it? | TechCrunch</a></li>
+<li><a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce">Who wins when AI does the shopping ? New evidence on... | McKinsey</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Amazon`, `#AI infrastructure`, `#acquisitions`, `#Trainium`, `#AI optimization`
+**标签**: `#AI agents`, `#e-commerce`, `#retail tech`, `#Meta`, `#Walmart`
 
 ---
 
-<a id="item-8"></a>
-## [医学 AI 迎来 3,200 个场景的压力测试，源自 BMJ 指南](https://arxiv.org/abs/2611.27007) ⭐️ 8.0/10
+<a id="item-22"></a>
+## [AI 让每个人的简历都完美无缺——现在招聘更难了](https://news.crunchbase.com/workplace/ai-bias-in-hr-hiring-job-applications/) ⭐️ 6.0/10
 
-研究人员构建了一个自动化流水线，从 436 份 BMJ Best Practice 临床专著中提取分支决策树，并生成 3,200 个临床场景，用于评估医学 AI 在诊断、治疗和并发症方面的表现，其中包括 731 对美国和国际化场景以及 630 个时间更新案例。 这很重要，因为医学 AI 基准测试一直困在人工专家编写的困境中，而这个流水线终于让基于指南的严格评估变得可扩展。它还揭示了一些令人不安的事实：完整的专著反而会降低性能，而 AI 辅助将初级保健医生的依从性从 50.5%提升到 70.0%——这是真实的临床信号，不是炒作。 经过临床医生校准的自动评分器使用 4 分制评分标准对管理计划进行评分，按临床严重程度对偏差进行分层，结果显示网络搜索（+0.8 个百分点）和多样本合成（+2.2 个百分点）叠加后达到+2.8 个百分点。令人惊讶的是，完整的专著始终不如精简摘录，这表明对 LLM 来说更多上下文并不总是更好。
+Crunchbase News 的一篇文章指出，求职者和在职员工都在使用 AI 来制作完美的申请材料和工作成果，这在 HR 领域造成了一种新的偏见：精致的呈现被过度高估。文章认为，这种 AI 驱动的精致可能掩盖真实能力，并讨论了实现更公平招聘和晋升的策略。 这很重要，因为 AI 不仅仅是在自动化任务——它还在悄然改写我们用来评判人才的信号。如果每个人的申请材料看起来都像专业写手打造的，那么优势就会转向那些能负担更好 AI 工具或已经懂得如何钻系统空子的人，而真正有能力但不够精致的候选人则会被落下。 文章指出，AI 生成的内容越来越难以与人类工作区分，使得简历筛选和写作样本等传统筛选方法变得不可靠。它建议公司需要重新思考评估方式，专注于可验证的技能和成果，而不是表面呈现。
 
-rss · arXiv AI · 11月23日 05:00
+rss · Crunchbase News · 11月24日 12:00
 
-**背景**: BMJ Best Practice 是一个临床决策支持工具，为医疗专业人员提供基于证据的指南，覆盖 30 多个专科。可以把它想象成医生不断更新的战术手册。这篇论文将这本手册变成了 AI 的测试，利用临床指南的分支逻辑创建逼真的场景。这就像用医学院的标准答案来给 AI 的作业打分——但标准答案就是实际的护理标准。
+**背景**: 还记得格式精美的简历和语法正确的求职信就足以让你获得面试机会的日子吗？那些日子已经一去不复返了。借助 ChatGPT 和 AI 驱动的申请机器人（WIRED 曾报道过一个申请了 5000 份工作的机器人），申请材料的基线质量已经飙升。现在 HR 团队淹没在精致的提交材料中，难以找到真正的佼佼者。这就像每个人都穿着同样令人印象深刻的服装参加化装舞会——你怎么分辨谁才真正有趣？
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://bestpractice.bmj.com/">Homepage | BMJ Best Practice</a></li>
-<li><a href="https://bestpractice.bmj.com/specialties">Specialties | BMJ Best Practice</a></li>
-<li><a href="https://getvivax.com/blog/how-to-benchmark-medical-ai-agents">How to Benchmark Medical AI Agents | Vivax News</a></li>
+<li><a href="https://www.wired.com/story/this-ai-bot-fills-out-job-applications-for-you-while-you-sleep/">This AI Bot Fills Out Job Applications for You While You Sleep | WIRED</a></li>
+<li><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/1748-8583.12609">Addressing Algorithmic Bias in AI‐Driven HRM Systems ...</a></li>
+<li><a href="https://dl.acm.org/doi/full/10.1145/3696457">Fairness and Bias in Algorithmic Hiring: A Multidisciplinary ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#medical-ai`, `#benchmarking`, `#evaluation`, `#clinical-decision-support`, `#arxiv`
-
----
-
-<a id="item-9"></a>
-## [无需标签和 Critic：DM-PRM 用 Yes/No 模型直接问出步骤奖励](https://arxiv.org/abs/2611.27068) ⭐️ 8.0/10
-
-一篇新的 arXiv 论文（2611.27068）提出了 DM-PRM，它将通用的 yes/no 决策模型转换为零样本的 process reward model \(PRM\)，无需步骤标签、学习到的 critic 或微调，就能为强化学习提供步骤级信用。在 Qwen2.5-1.5B 上，它让 GRPO 在 ALFWorld 上提升超过 20 分，在 WebShop 上提升超过 10 分，并且也改进了 GiGPO 和 GraphGPO。 这很重要，因为步骤级信用分配是语言 agent 强化学习的瓶颈，而 DM-PRM 绕过了通常昂贵的机制（标签、critic、LLM 评判器），只需在每一步问一个 yes/no 问题。如果这个方法经得起检验，它将大幅降低 process reward modeling 的成本和门槛，可能改变该领域处理 agent 强化学习的方式。 该方法在每一步问一个问题，并将标准化的答案加到 advantage 上，只需为每个环境提供一个 question text，就能插入任何 policy-gradient 方法。值得注意的是，这些分数还能在失败的 rollout 中定位有用的步骤，并且训练后的 agent 会放弃空闲动作，转而探索而不是绕圈——这表明奖励信号确实有意义。
-
-rss · arXiv AI · 11月23日 05:00
-
-**背景**: Process reward model \(PRM\) 就像教练，对每一步动作给出反馈，而不仅仅是最终得分，这对于在多步任务上训练语言 agent 至关重要。但传统上训练 PRM 需要步骤级的人工标签或学习到的 critic，这既昂贵又耗时。DM-PRM 颠覆了这一模式：它利用一个已经能用概率回答 yes/no 问题的模型来评判每一步，无需训练。可以把它想象成在每一步问一个懂行的朋友“这一步走得好吗？”，而不是聘请一位教练。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://arxiv.org/abs/2504.16828">[2504.16828] Process Reward Models That Think - arXiv.org A Survey of Process Reward Models: From Outcome Signals to ... Process Reward Models (PRM): Definition &amp; AI Training PRM-PBE: Process Reward Model for Reinforcement Learning in ... Process Reward Model (PRM) Overview - emergentmind.com Process Reward Model (PRM) - AI Glossary | Inference Systems PRM-PBE: Process Reward Model for Reinforcement Learning in ...</a></li>
-<li><a href="https://www.reinforcement-learning.com/kb/grpo">GRPO: Group Relative Policy Optimization</a></li>
-<li><a href="https://arxiv.org/abs/2010.03768">[2010.03768] ALFWorld: Aligning Text and Embodied ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#reinforcement-learning`, `#process-reward-models`, `#language-agents`, `#LLM`, `#credit-assignment`
-
----
-
-<a id="item-10"></a>
-## [论文证明：完美的 LLM 护栏在计算上不可能实现](https://arxiv.org/abs/2611.27260) ⭐️ 8.0/10
-
-一篇新的 arXiv 论文（2611.27260）证明：一个可计算的护栏能够拦截所有禁止输出并通过所有允许输出，当且仅当输出策略是可判定的。对于不可判定的策略，每个护栏都会错误分类无限多个字符串，而且每个拦截所有禁止输出的护栏也会排除无限多个允许的输出。 这很重要，因为它给整个护栏行业设定了一个硬性的理论天花板：任何承诺完美安全的人要么在撒谎，要么不懂可计算性理论。它把责任重新推回给开发者、政策制定者和用户，要求他们真正审视自己声称和允许的内容，而不是躲在神奇的过滤器后面。 论文将这一刻画应用于算术真值、程序行为以及对理想化接收者的有害指令，并区分了护栏（guards）与执行监视器（execution monitors）。它还识别了有界和可拦截的情况，在这些情况下精确执行是可能的，并澄清这些结果并未建立平均误差的正下界。
-
-rss · arXiv AI · 11月23日 05:00
-
-**背景**: 在可计算性理论中，一个问题如果是可判定的，意味着图灵机总能在有限时间内回答是或否；否则就是不可判定的，比如停机问题。护栏本质上就是一个读取模型输出并决定允许或阻止的程序。这篇论文的洞见简单却致命：如果定义禁止内容的策略是不可判定的，那么没有任何算法能完美执行它。这和无法写出完美的杀毒软件或完美的抄袭检测器是同一个道理。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Undecidable_problem">Undecidable problem - Wikipedia</a></li>
-<li><a href="https://eecs376.github.io/notes/computability.html">Introduction to Computability — Foundations of Computer Science...</a></li>
-<li><a href="https://www.morphllm.com/llm-guardrails">LLM Guardrails (2026): Failure Taxonomy, Libraries Compared...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI safety`, `#guardrails`, `#computability`, `#LLM`, `#policy decidability`
-
----
-
-<a id="item-11"></a>
-## [量化让安全性能参差不齐，良性后缀竟成越狱工具](https://arxiv.org/abs/2611.27424) ⭐️ 8.0/10
-
-一篇新的 arXiv 论文审计了量化对 LLM 能力和安全性的影响，发现 Qwen3-4B 在量化后模型防护和偏见会退化，而真实性保持稳定——作者将这种现象称为“Jagged Robustness”。论文还展示了通用对抗后缀，这些后缀对完整模型无害，却能成功越狱量化版本。 这很重要，因为大家都以为量化是免费的午餐——压缩模型、损失几个点的准确率，然后继续。这篇论文表明，安全和偏见可能在基准测试看起来正常时悄悄恶化，这意味着成千上万个已部署的量化模型可能带着没人测试过的薄弱防护栏上线。 退化并不均匀：任务复杂度、评估方法和生成连贯性都会驱动这种参差不齐，作者通过展示量化模型更顺从不安全请求来证实这一点。最精彩的是，针对完整模型优化为良性的对抗后缀，在量化模型上却变成了越狱——这清楚地证明了鲁棒性不会均匀迁移。
-
-rss · arXiv AI · 11月23日 05:00
-
-**背景**: 量化是让 LLM 运行更便宜的标准技巧：将权重从 16 位浮点数压缩到 8 位或 4 位整数，内存减少 50–75%，而质量损失据称只有 1–3%。大多数人把这种质量损失当作一个单一数字，但这篇论文认为它实际上是一个参差不齐的地形——有些能力保持住了，另一些则悄悄崩溃。如果你在生产环境中运行本地 Qwen3-4B 或任何量化模型，这提醒你：“它还能回答问题”并不等于“它仍然安全”。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://localllm.in/blog/quantization-explained">The Complete Guide to LLM Quantization - localllm.in</a></li>
-<li><a href="https://security.unboundcompute.com/adversarial-suffix-attack/">Adversarial Suffix Attacks : The Gibberish String That Jailbreaks ...</a></li>
-<li><a href="https://huggingface.co/Qwen/Qwen3-4B">Qwen/Qwen3-4B · Hugging Face</a></li>
-
-</ul>
-</details>
-
-**标签**: `#LLM quantization`, `#AI safety`, `#adversarial attacks`, `#model robustness`, `#bias`
-
----
-
-<a id="item-12"></a>
-## [AI 设计的 CPU 会说 Interaction Nets，能效宣称提升 4.59 倍](https://www.marktechpost.com/2026/11/23/architect-labs-frostbite-ai-designed-cpu-interaction-nets/) ⭐️ 8.0/10
-
-Architect Labs 发布了 Frostbite，这是一款由 AI 设计、在硬件层面原生执行 interaction nets 的 CPU。该设计从理论一路推进到 7nm GDS 版图，pre-silicon 测试显示其每瓦性能是传统 in-order 核心的 4.59 倍。 这之所以重要，是因为它同时挑战了两个“神圣”假设：von Neumann 执行模型和“只有人类才能设计芯片”。如果 pre-silicon 数据在真实硅片上站得住脚，它可能开辟一条由 AI agent 端到端设计非 von Neumann 加速器的路径——但在 tapeout 和实测之前，这仍然只是一次非常惊艳的仿真。 Interaction nets 是一种图重写计算模型，agent 通过端口和重写规则进行局部交互，因此天然并行，非常适合映射到硬件。4.59 倍的每瓦性能是 pre-silicon 数据，来自仿真和综合估算，而非实测硅片——这是一个关键前提。
-
-rss · MarkTechPost · 11月23日 10:05
-
-**背景**: Interaction nets 由法国数学家 Yves Lafont 于 1989 年提出，是一种源自线性逻辑的图计算模型。你可以把它想象成一组由导线连接的 agent，当两个 agent 接触时，它们按照局部规则互相重写，计算就发生了——没有全局指令指针，也没有共享内存瓶颈。这让它天然适合并行硬件，但几乎没有人围绕它构建过商用 CPU。与此同时，7nm GDS 意味着设计已经推进到流片前的最终版图阶段，距离真正可工作的芯片还很远，但对 AI 生成的设计来说已经是一个严肃的里程碑。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Interaction_nets">Interaction nets - Wikipedia</a></li>
-<li><a href="https://www.leadsoc.com/vlsi-design-flow/">VLSI Design Flow Explained – RTL to GDSII - leadsoc.com</a></li>
-<li><a href="https://www.techpowerup.com/336271/intel-arc-xe3-celestial-gpu-reaches-pre-silicon-validation-tapeout-next">Intel Arc Xe3 &quot;Celestial&quot; GPU Reaches Pre - Silicon Validation ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI-designed hardware`, `#interaction nets`, `#CPU architecture`, `#chip design`, `#performance per watt`
-
----
-
-<a id="item-13"></a>
-## [Stalwart 宣称可直接替换 Exchange，但投递难题依然存在](https://stalw.art/blog/microsoft-exchange-replacement/) ⭐️ 7.0/10
-
-Stalwart Labs 发布了 Stalwart 1.2.0，声称该版本使这款开源邮件服务器成为 Microsoft Exchange 的技术级直接替代品，支持 Outlook 客户端和 Microsoft 协议。 这对开源邮件生态来说是一个真正的里程碑，但不会让企业一夜之间抛弃 Exchange——锁定效应是文化和运营层面的，而不仅仅是技术上的。更大的胜利是给系统管理员提供了一条可信的迁移路径和压力释放阀。 Stalwart 用 Rust 编写，支持 JMAP、IMAP4rev2、POP3、SMTP、CalDAV、CardDAV 和 WebDAV，并自动配置 DNS 和 DKIM。但正如评论者指出的，技术兼容性并不能解决投递问题：Outlook 可能封禁你整个 /24 IP 段，迫使你使用能看到所有邮件的 SMTP 中继。
-
-hackernews · shaunpud · 11月23日 22:32 · [社区讨论](https://news.ycombinator.com/item?id=50620349)
-
-**背景**: 二十多年来，Microsoft Exchange 一直是企业默认的邮件服务器，而 Outlook 是大家又爱又恨却逃不掉的客户端。所谓“直接替代品”意味着 Stalwart 可以嵌入该环境，无需更改客户端或工作流程。但邮件投递是另一场战斗：Outlook 和 Gmail 等大型提供商评判你的 IP 声誉，自托管服务器常常在发送第一封邮件之前就被封禁。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://stalw.art/blog/microsoft-exchange-replacement/">Stalwart is now a drop-in replacement for Microsoft Exchange</a></li>
-<li><a href="https://stalw.art/">Stalwart Mail &amp; Collaboration Server</a></li>
-<li><a href="https://powerdmarc.com/self-hosting-email/">Self-Hosting Email In 2026: Is Running A Linux Mail Server ...</a></li>
-
-</ul>
-</details>
-
-**社区讨论**: HN 评论者意见分歧：一些人称赞 Stalwart 的质量，但警告 Outlook 的 /24 IP 封禁让自托管很痛苦；另一些人则认为支持 Microsoft 协议只会延长 Exchange 的锁定并损害开放邮件生态。还有人质疑企业采用率和长期许可的可持续性。
-
-**标签**: `#email`, `#open-source`, `#microsoft-exchange`, `#self-hosting`, `#interoperability`
-
----
-
-<a id="item-14"></a>
-## [Jensen Huang 因涉嫌间谍绯闻将面临参议院听证](https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/) ⭐️ 7.0/10
-
-Nvidia CEO Jensen Huang 定于下周在参议院作证，内容涉及他与 Alice Huang 的绯闻，后者是疑似中国间谍，曾领导 Megaspeed。此次听证会是在两党呼吁其作证后举行的，而 Megaspeed 将面临限制，除非获得联邦特别许可，否则不得与美国公司做生意。 这很重要，因为它将 AI 领域最重要的 CEO 直接置于国家安全丑闻的靶心，威胁到 Nvidia 的政治资本，并可能影响其应对出口管制的能力。老实说，市场尚未将 Huang 个人面临的这种政治风险计入价格。 参议院听证会是两党共同参与的，意味着 Huang 将面临来自双方的尖锐问题。与此同时，丑闻中心的公司 Megaspeed 除非获得特别许可，否则将被禁止与美国做生意——此举可能波及 Nvidia 的供应链。
-
-rss · TechCrunch AI · 11月23日 18:12
-
-**背景**: Jensen Huang 是 Nvidia 的长期 CEO，这家芯片巨头的 GPU 驱动着大多数 AI 模型。Alice Huang（无亲属关系）是新加坡数据中心公司 Megaspeed 的前高管，被指与中国情报机构有关联。两人在一起的照片曝光后，丑闻爆发，现在国会希望就潜在的利益冲突和国家安全风险得到答案。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.nytimes.com/2026/11/10/technology/alice-huang-megaspeed-nvidia-jensen-huang.html">Who Is Alice Huang , the Woman in the Middle of Nvidia’s Spy Scandal?</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/nov/13/a-baffling-trail-from-australia-to-singapore-what-is-megaspeed-the-company-implicated-in-downfall-of-nvidias-jensen-huang">A baffling trail from Australia to Singapore: what is Megaspeed , the...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Nvidia`, `#Jensen Huang`, `#Senate testimony`, `#national security`, `#tech industry`
-
----
-
-<a id="item-15"></a>
-## [Oregon 和 Virginia 起诉 SpaceX，指控 Grok 生成色情深度伪造](https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit) ⭐️ 7.0/10
-
-周一，Oregon 总检察长 Dan Rayfield 和 Virginia 总检察长 Jay Jones 分别对 SpaceX 提起诉讼，指控其违反消费者保护法，涉及 Grok AI 的色情深度伪造以及对 X 和 Grok 安全性的虚假宣传。 这很重要，因为这是州总检察长首次就深度伪造危害直接针对 AI 公司，开创了先例，可能迫使整个行业重新思考安全声明。如果诉讼成功，预计会出现一波效仿行动，AI 营销也会更加谨慎。 起诉书指控 SpaceX 无视行业标准保障措施，并虚假宣传 Grok 和 X 的安全性，Virginia 还指控 Musk 故意误导用户。值得注意的是，Grok 在公众强烈抗议后才将图像生成限制为付费用户——这种被动举措在法庭上无济于事。
-
-rss · The Verge AI · 11月23日 18:26
-
-**背景**: Grok 是 Elon Musk 的 AI 聊天机器人，集成在 X（前 Twitter）中。它可以生成图像，用户利用它制作真实人物（包括名人）的非自愿色情深度伪造。各州现在利用通常用于虚假广告的消费者保护法，让 AI 公司对此类危害负责。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html">SpaceX sued by 2 states over AI deepfake porn, Grok ... - CNBC</a></li>
-<li><a href="https://www.nytimes.com/2026/01/09/technology/grok-deepfakes-ai-x.html">Grok , Elon Musk’s A . I ., Is Generating Sexualized Images of Real...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI regulation`, `#deepfakes`, `#consumer protection`, `#SpaceX`, `#Grok`
-
----
-
-<a id="item-16"></a>
-## [OpenAI 与 Cisco 推出 Shirudo：Linux 打补丁时的安全毯](https://openai.com/index/introducing-shirudo) ⭐️ 7.0/10
-
-OpenAI 和 Cisco 推出了 Shirudo，这是一个开源 Linux 运行时，可以在永久补丁开发和推出期间为运行中的系统提供临时保护。该工具于 2026 年 11 月 23 日发布，利用 eBPF 技术在不需立即重启的情况下保护系统。 这很重要，因为给 Linux 系统打补丁通常意味着停机或暴露窗口，而 Shirudo 提供了一个权宜之计，可以让运维团队免于深夜紧急重启。这也表明 OpenAI 对基础设施安全的兴趣日益增长，而不仅仅是 AI 模型。 Shirudo 使用 eBPF 来应用运行时保护，这很巧妙，因为它避免了内核修改，并且可以在活动系统上工作。然而，细节很少——还没有关于性能开销或它可以缓解哪些特定漏洞的消息。
-
-rss · OpenAI Blog · 11月23日 21:20
-
-**背景**: 给 Linux 系统打补丁是一场持续的战斗：你必须快速修复漏洞，但重启生产服务器既危险又具有破坏性。Shirudo 就像一个临时盾牌——可以把它想象成在等待合适的盔甲（补丁）到来时穿的防弹背心。它是开源的，所以任何人都可以检查和贡献，这对安全工具至关重要。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://openai.com/index/introducing-shirudo/">OpenAI and Cisco introduce Shirudo | OpenAI</a></li>
-<li><a href="https://www.unite.ai/openai-launches-shirudo-to-protect-running-linux-systems/">OpenAI Launches Shirudo to Protect Running Linux Systems</a></li>
-<li><a href="https://blockchain.news/news/openai-cisco-launch-shirudo-linux-security">OpenAI and Cisco Launch Shirudo to Enhance Linux Security</a></li>
-
-</ul>
-</details>
-
-**标签**: `#security`, `#linux`, `#open-source`, `#patching`, `#runtime`
-
----
-
-<a id="item-17"></a>
-## [Ai2 发布 RoboTrack：点跟踪在机器人操作中走向现实](https://huggingface.co/blog/allenai/robotrack) ⭐️ 7.0/10
-
-Allen Institute for AI \(Ai2\) 于 2026 年 11 月 23 日发布了 RoboTrack，包括一个新的基准测试、合成训练数据集和两个模型（RoboTracker），旨在提升机器人在真实世界操作任务中跟踪物体的能力。Ai2 报告称，RoboTracker 成功完成了 20 次湿实验室移液任务中的 17 次。 这很重要，因为点跟踪是精确操作的基础能力，而专门的基准测试和模型可能最终为机器人研究者提供一种标准的进度衡量方式。这不是范式转变，但正是这种不起眼的基础设施工作推动了领域前进。 该基准测试包含模拟和真实世界数据集，并提供密集的 ground-truth 点轨迹，支持多种跟踪架构的训练和评估，包括 CoTracker3、TAPNext 和 AllTracker。RoboTracker 在 20 次湿实验室移液任务中成功完成 17 次，这表明它不仅仅是实验室玩具，而是为真实世界的精确性而构建的。
-
-rss · Hugging Face Blog · 11月23日 17:20
-
-**背景**: 点跟踪就像赋予机器人一种能力，使其在物体移动时始终盯住物体上的特定点——可以把它想象成手机面部跟踪的超级增强版，但针对的是任意物体上的任意点。在机器人领域，这对于倒液体或组装零件等任务至关重要，因为即使短暂丢失一个点也可能导致失败。RoboTrack 提供了一种标准化的方式来测试和训练这些跟踪器，而这正是该领域一直缺失的。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://allenai.org/blog/robotrack">RoboTrack: Point tracking for real-world robotic manipulation</a></li>
-<li><a href="https://www.unite.ai/ai2-releases-robotrack-to-test-and-train-robot-point-trackers/">Ai2 Releases RoboTrack to Test and Train Robot Point ...</a></li>
-<li><a href="https://github.com/robotrack24/RoboTrack">GitHub - robotrack24/RoboTrack: Benchmark and Data for Point ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#robotics`, `#point tracking`, `#computer vision`, `#manipulation`, `#AI research`
-
----
-
-<a id="item-18"></a>
-## [Meta 的 TLX 为 Triton 注入底层 GPU 超能力](https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/) ⭐️ 7.0/10
-
-Meta 推出了 TLX（Triton Low-Level Extensions），为 Python Triton kernel 增加了 warp-group、barrier、TMA 和 cluster 控制。它已在 Meta 的广告和 LLM 工作负载中投入生产，覆盖 Hopper、Blackwell 和 AMD MI350 GPU。 这很重要，因为 Triton 一直被视为 GPU 编程中“简单但不够快”的选择，而 TLX 让 Meta 无需离开 Python 就能榨取出接近手工调优 CUDA 的性能。这也表明 Triton 正在成为真正的跨厂商 GPU 语言，而不仅仅是 NVIDIA 的便利工具。 TLX 暴露了 warp-group 同步、内存 barrier、用于异步数据搬运的 TMA（Tensor Memory Accelerator）以及 thread-block cluster 控制等硬件原语——这些以前只能通过 CUDA 或内联 PTX 访问。它能在 AMD MI350 以及 NVIDIA Hopper 和 Blackwell 上运行，这才是真正让人惊讶的地方。
-
-rss · MarkTechPost · 11月23日 08:24
-
-**背景**: Triton 是 OpenAI 推出的开源类 Python 语言，让研究人员无需了解 CUDA 就能编写 GPU kernel；它自动处理内存合并和共享内存分块，并支撑了 PyTorch 2 编译器的大部分功能。但 Triton 的高层抽象有时会让前沿 kernel 的性能打折扣。TLX 是 Meta 的答案：保留 Triton 的易用性，但在需要 warp 级控制、TMA 异步拷贝或 cluster 启动时直通硬件——这些技巧以前需要手写 CUDA。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://openai.com/index/triton/">Introducing Triton : Open-source GPU programming for... | OpenAI</a></li>
-<li><a href="https://gpu.org/programming/triton/">Triton — GPU programming — gpu .org</a></li>
-<li><a href="https://kerneldigest.dev/glosario/hardware/tensor-memory-accelerator-tma">Tensor Memory Accelerator ( TMA ) — KernelDigest</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Triton`, `#GPU programming`, `#Meta`, `#ML systems`, `#compilers`
-
----
-
-<a id="item-19"></a>
-## [Google AI Mode 现在能读取你的 Drive 和 Wallet](https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/) ⭐️ 6.0/10
-
-Google Search 中的 AI Mode 现在可以读取 Drive 和 Wallet 中的数据，将 Personal Intelligence 功能从 Gmail、Photos 和 YouTube 扩展到更多 Google 应用，以提供更个性化的回答。 这很重要，因为 Google 终于开始利用 OpenAI 和 Anthropic 难以复制的优势：你留在其生态系统中数十年的个人数据。这让 AI Mode 更具粘性，但也提高了隐私风险——每增加一个数据源，要么让你更信任 Google，要么让你更想逃离。 Personal Intelligence 允许你精确选择要关联哪些应用，Google 表示数据仅用于生成回答——但真正的巧妙之处在于，AI Mode 现在可以一次性将搜索查询与你的收据、旅行计划和支付历史结合起来。
-
-rss · TechCrunch AI · 11月23日 19:14
-
-**背景**: 可以把 Personal Intelligence 看作 Google 对 AI 长期难题的回应：聊天机器人并不了解你。通过将 Gemini 连接到你的 Gmail、Photos，以及现在的 Drive 和 Wallet，Google 希望其助手感觉像陪伴你多年的伙伴。AI Mode 是将 Gemini 变成对话式答案引擎的搜索标签页，而这次更新让这个引擎变得个性化。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/">Personal Intelligence: Connecting Gemini to Google apps</a></li>
-<li><a href="https://search.google/ways-to-search/ai-mode/">Google AI Mode - a new way to search , whatever’s on your mind</a></li>
-<li><a href="https://www.theverge.com/google-io/670439/google-ai-mode-search-io-2025">Google launches AI Mode to everyone in the US, adds... | The Verge</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Google`, `#AI`, `#personalization`, `#privacy`, `#product-update`
+**标签**: `#AI bias`, `#HR technology`, `#hiring`, `#ethics`, `#future of work`
 
 ---
